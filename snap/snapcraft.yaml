@@ -8,6 +8,7 @@ description: |
   Vault, automatically retrieving keys and opening LUKS dm-crypt devices on boot.
 
 adopt-info: vaultlocker
+license: Apache-2.0
 platforms:
   amd64:
   arm64:
